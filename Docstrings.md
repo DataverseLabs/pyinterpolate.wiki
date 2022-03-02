@@ -1,13 +1,13 @@
 # Docstrings within Pyinterpolate
 
-`This part of package is far from complete! We need your help with docstrings and documentation management!`
+`This part of the package is far from complete! We need your help with docstrings and documentation management!`
 
 ## Contents
 
 - [Introduction](#introduction)
 - [Changelog](#changelog)
 - [Function Docstring](#functions)
-- [Class Docstring](#classes)
+- [Class Docstring](#class)
 - [Module Docstring](#modules)
 - [More Resources and Bibliography](#resources)
 
