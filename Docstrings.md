@@ -251,8 +251,8 @@ class GeoDataClass:
     __str__()
         Prints current state of the object.
         
-    Example
-    -------
+    Examples
+    --------
     >>> geo = GeoDataClass(0)
     >>> geo.square(3)
     >>> print(geo)
