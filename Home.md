@@ -4,7 +4,7 @@ Are you a user? Developer? Researcher? This wiki is for you, and you can find he
 
 ## User
 
-- [Current release cycle](https://github.com/DataverseLabs/pyinterpolate/wiki/Release-Plan-2023%E2%80%902024)
+[TBA]
 
 ## Researcher
 
